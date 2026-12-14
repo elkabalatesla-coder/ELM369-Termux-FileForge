@@ -1,0 +1,27 @@
+{
+  "name": "elm369_demo",
+  "dirs": ["src", "tests", "docs"],
+  "files": [
+    {
+      "path": "src/main.py",
+      "content": "def main():\n    print('ELM369 FileForge demo ready')\n\nif __name__ == '__main__':\n    main()\n"
+    },
+    {
+      "path": "src/__init__.py",
+      "content": "# elm369_demo\n"
+    },
+    {
+      "path": "README.md",
+      "template": "readme_basic",
+      "variables": {
+        "project_name": "ELM369 Demo",
+        "description": "Demonstration project created by Termux FileForge v0.1.0",
+        "main_script": "src/main.py"
+      }
+    },
+    {
+      "path": "tests/test_smoke.py",
+      "content": "def test_smoke():\n    assert True\n"
+    }
+  ]
+}
